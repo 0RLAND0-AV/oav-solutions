@@ -5,10 +5,16 @@ const services = [
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
       </svg>
     ),
-    title: 'Automatización con n8n',
+    title: 'Automatización Empresarial con n8n',
     description:
-      'Diseño y despliego flujos de trabajo automáticos que conectan tus apps, APIs y bases de datos. Olvídate de las tareas repetitivas y enfócate en crecer.',
-    tags: ['n8n', 'Webhooks', 'APIs', 'CRM', 'WhatsApp'],
+      'Diseñamos e implementamos flujos de trabajo automáticos que integran tus herramientas existentes: CRM, ERP, WhatsApp Business, bases de datos, APIs externas y más. Liberamos tiempo valioso de tu equipo eliminando tareas repetitivas.',
+    benefits: [
+      'Integración con +400 aplicaciones',
+      'Reducción de 70% en tiempo operativo',
+      'Documentación completa incluida',
+      'Capacitación del equipo'
+    ],
+    tags: ['n8n', 'Webhooks', 'APIs', 'Zapier Alternative', 'WhatsApp Business'],
     color: 'from-cyan-500/10 to-cyan-500/0 border-cyan-500/20',
     accent: 'text-cyan-400',
   },
@@ -20,8 +26,14 @@ const services = [
     ),
     title: 'Desarrollo Web Fullstack',
     description:
-      'Aplicaciones web rápidas, escalables y con buen diseño. Desde landing pages que convierten hasta sistemas internos con lógica compleja.',
-    tags: ['React', 'Node.js', 'TypeScript', 'PostgreSQL', 'Vite'],
+      'Aplicaciones web modernas y escalables diseñadas para tus necesidades específicas. Desde landing pages optimizadas para conversión hasta sistemas internos complejos con gestión de usuarios, pagos y reportes avanzados.',
+    benefits: [
+      'Diseño responsive garantizado',
+      'SEO optimizado desde el inicio',
+      'Velocidad de carga <2 segundos',
+      'Hosting y dominio incluido'
+    ],
+    tags: ['React', 'Node.js', 'TypeScript', 'PostgreSQL', 'AWS'],
     color: 'from-blue-500/10 to-blue-500/0 border-blue-500/20',
     accent: 'text-blue-400',
   },
@@ -33,8 +45,14 @@ const services = [
     ),
     title: 'Integración Estratégica de IA',
     description:
-      'Incorporo modelos de lenguaje, chatbots inteligentes y pipelines de IA generativa directamente en tu producto o proceso de negocio.',
-    tags: ['OpenAI', 'LangChain', 'Embeddings', 'RAG', 'Agentes'],
+      'Implementamos soluciones de Inteligencia Artificial que generan valor real para tu negocio: chatbots inteligentes con tu información, análisis automático de documentos, asistentes virtuales personalizados y más.',
+    benefits: [
+      'Chatbots 24/7 con IA',
+      'Respuestas basadas en tu data',
+      'Reducción de costos de atención',
+      'Análisis y mejora continua'
+    ],
+    tags: ['OpenAI', 'Claude API', 'RAG', 'Agentes IA', 'Fine-tuning'],
     color: 'from-violet-500/10 to-violet-500/0 border-violet-500/20',
     accent: 'text-violet-400',
   },
@@ -49,21 +67,21 @@ export default function ServicesSection() {
       <div className="max-w-6xl mx-auto">
         {/* Section header */}
         <div className="text-center mb-16">
-          <span className="text-cyan-400 text-xs font-semibold tracking-widest uppercase">Servicios</span>
+          <span className="text-cyan-400 text-xs font-semibold tracking-widest uppercase">Nuestros Servicios</span>
           <h2
             id="services-heading"
             className="text-4xl md:text-5xl font-bold text-white mt-3 mb-4"
             style={{ fontFamily: 'Syne, sans-serif' }}
           >
-            Lo que puedo hacer por ti
+            Soluciones completas para tu empresa
           </h2>
-          <p className="text-gray-500 max-w-xl mx-auto text-base">
-            Soluciones técnicas con enfoque práctico. Sin complicaciones, con resultados reales.
+          <p className="text-gray-500 max-w-2xl mx-auto text-base">
+            Cada proyecto incluye análisis inicial gratuito, propuesta técnica detallada y garantía de satisfacción. Sin sorpresas, sin costos ocultos.
           </p>
         </div>
 
         {/* Cards */}
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-3 gap-6 mb-12">
           {services.map((service) => (
             <article
               key={service.title}
@@ -81,9 +99,21 @@ export default function ServicesSection() {
               >
                 {service.title}
               </h3>
-              <p className="text-gray-400 text-sm leading-relaxed mb-6">
+              <p className="text-gray-400 text-sm leading-relaxed mb-5">
                 {service.description}
               </p>
+
+              {/* Benefits */}
+              <div className="mb-6 space-y-2">
+                {service.benefits.map(benefit => (
+                  <div key={benefit} className="flex items-start gap-2">
+                    <svg className={`w-4 h-4 mt-0.5 flex-shrink-0 ${service.accent}`} fill="currentColor" viewBox="0 0 20 20">
+                      <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
+                    </svg>
+                    <span className="text-gray-300 text-xs">{benefit}</span>
+                  </div>
+                ))}
+              </div>
 
               {/* Tags */}
               <div className="flex flex-wrap gap-2">
@@ -101,6 +131,45 @@ export default function ServicesSection() {
               <div className="absolute -bottom-6 -right-6 w-24 h-24 rounded-full bg-current opacity-0 group-hover:opacity-5 blur-2xl transition-opacity duration-500" />
             </article>
           ))}
+        </div>
+
+        {/* Process section */}
+        <div className="mt-20 bg-white/[0.02] border border-white/5 rounded-2xl p-8 md:p-10">
+          <h3 className="text-2xl md:text-3xl font-bold text-white mb-8 text-center" style={{ fontFamily: 'Syne, sans-serif' }}>
+            Nuestro proceso de trabajo
+          </h3>
+          <div className="grid md:grid-cols-4 gap-6">
+            {[
+              {
+                step: '01',
+                title: 'Consultoría inicial',
+                desc: 'Llamada de 30 min para entender tus necesidades y objetivos. Sin costo.',
+              },
+              {
+                step: '02',
+                title: 'Propuesta técnica',
+                desc: 'Documento detallado con alcance, tecnologías, timeline y presupuesto.',
+              },
+              {
+                step: '03',
+                title: 'Desarrollo e iteración',
+                desc: 'Implementación con entregas parciales para tu feedback y ajustes.',
+              },
+              {
+                step: '04',
+                title: 'Entrega y soporte',
+                desc: 'Lanzamiento, documentación, capacitación y soporte post-entrega.',
+              },
+            ].map((phase) => (
+              <div key={phase.step} className="text-center">
+                <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 font-bold text-lg mb-4" style={{ fontFamily: 'Syne, sans-serif' }}>
+                  {phase.step}
+                </div>
+                <h4 className="text-white font-semibold mb-2 text-sm">{phase.title}</h4>
+                <p className="text-gray-500 text-xs leading-relaxed">{phase.desc}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>

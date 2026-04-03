@@ -4,7 +4,7 @@ import { Link, useLocation } from 'react-router-dom'
 const NAV_LINKS = [
   { label: 'Inicio', href: '/#inicio' },
   { label: 'Servicios', href: '/#servicios' },
-  { label: 'Sobre mí', href: '/#sobre-mi' },
+  { label: 'Nosotros', href: '/#sobre-mi' },
   { label: 'Contacto', href: '/#contacto' },
 ]
 
@@ -29,16 +29,19 @@ export default function Header() {
     >
       <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
         {/* Logo */}
-        <Link to="/" className="flex items-center gap-2 group" aria-label="OAV Solutions - Inicio">
-          <div className="relative w-9 h-9">
-            <div className="absolute inset-0 rounded-lg bg-cyan-500/20 group-hover:bg-cyan-500/30 transition-colors" />
+        <Link to="/" className="flex items-center gap-2.5 group" aria-label="OAV Solutions - Inicio">
+          <div className="relative w-10 h-10">
+            <div className="absolute inset-0 rounded-lg bg-gradient-to-br from-cyan-500/30 to-blue-600/20 group-hover:from-cyan-500/40 group-hover:to-blue-600/30 transition-all" />
             <div className="absolute inset-0 flex items-center justify-center">
-              <span className="font-display text-cyan-400 font-bold text-sm tracking-tight" style={{ fontFamily: 'Syne, sans-serif' }}>OAV</span>
+              <span className="font-display text-cyan-400 font-bold text-base tracking-tight" style={{ fontFamily: 'Syne, sans-serif' }}>OAV</span>
             </div>
           </div>
-          <span className="text-white font-semibold text-lg tracking-tight" style={{ fontFamily: 'Syne, sans-serif' }}>
-            Solutions
-          </span>
+          <div className="flex flex-col">
+            <span className="text-white font-bold text-base leading-none" style={{ fontFamily: 'Syne, sans-serif' }}>
+              OAV Solutions
+            </span>
+            <span className="text-gray-500 text-[10px] tracking-wide">Automatización Empresarial</span>
+          </div>
         </Link>
 
         {/* Desktop nav */}
@@ -58,13 +61,13 @@ export default function Header() {
 
         {/* CTA */}
         <a
-          href="mailto:pablogamo666@gmail.com"
-          className="hidden md:inline-flex items-center gap-2 bg-cyan-500/10 hover:bg-cyan-500/20 border border-cyan-500/30 hover:border-cyan-400/50 text-cyan-400 text-sm font-medium px-4 py-2 rounded-lg transition-all duration-200"
+          href="#contacto"
+          className="hidden md:inline-flex items-center gap-2 bg-cyan-500/10 hover:bg-cyan-500/20 border border-cyan-500/30 hover:border-cyan-400/50 text-cyan-400 text-sm font-medium px-5 py-2.5 rounded-lg transition-all duration-200"
         >
           <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z" />
           </svg>
-          Conversemos
+          Solicitar Consultoría
         </a>
 
         {/* Mobile hamburger */}
@@ -97,10 +100,11 @@ export default function Header() {
             </a>
           ))}
           <a
-            href="mailto:pablogamo666@gmail.com"
-            className="mt-2 text-center bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-sm font-medium px-4 py-2 rounded-lg"
+            href="#contacto"
+            onClick={() => setMenuOpen(false)}
+            className="mt-2 text-center bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-sm font-medium px-4 py-2.5 rounded-lg"
           >
-            Conversemos
+            Solicitar Consultoría
           </a>
         </div>
       )}
