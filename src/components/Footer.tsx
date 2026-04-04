@@ -88,7 +88,7 @@ export default function Footer() {
           
           <div className="flex items-center gap-4">
             <a
-              href="mailto:pablogamo666@gmail.com"
+              href="mailto:contacto@oavsolutions.lat"
               className="text-gray-500 hover:text-cyan-400 transition-colors"
               aria-label="Email"
             >

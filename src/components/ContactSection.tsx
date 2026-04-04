@@ -164,7 +164,7 @@ export default function ContactSection() {
               </h3>
               <div className="space-y-4">
                 <a
-                  href="mailto:pablogamo666@gmail.com"
+                  href="mailto:contacto@oavsolutions.lat"
                   className="flex items-start gap-3 text-gray-300 hover:text-cyan-400 transition-colors group"
                 >
                   <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5 mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -172,7 +172,7 @@ export default function ContactSection() {
                   </svg>
                   <div>
                     <div className="text-sm font-medium">Email</div>
-                    <div className="text-sm">pablogamo666@gmail.com</div>
+                    <div className="text-sm">contacto@oavsolutions.lat</div>
                   </div>
                 </a>
 

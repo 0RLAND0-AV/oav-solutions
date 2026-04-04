@@ -73,10 +73,10 @@ export default function TermsPage() {
             <p className="text-sm text-gray-500">
               ¿Tienes preguntas sobre estos términos? Escríbenos a{' '}
               <a
-                href="mailto:pablogamo666@gmail.com"
+                href="mailto:contacto@oavsolutions.lat"
                 className="text-cyan-400 hover:text-cyan-300 underline underline-offset-2 transition-colors"
               >
-                pablogamo666@gmail.com
+                contacto@oavsolutions.lat
               </a>
             </p>
           </div>

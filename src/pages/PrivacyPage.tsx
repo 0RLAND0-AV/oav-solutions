@@ -138,10 +138,10 @@ export default function PrivacyPage() {
               Como titular de los datos, tienes derecho a acceder, rectificar, limitar o solicitar la eliminación
               de tu información personal. Puedes ejercer estos derechos enviando un correo electrónico a{' '}
               <a
-                href="mailto:pablogamo666@gmail.com"
+                href="mailto:contacto@oavsolutions.lat"
                 className="text-cyan-400 hover:text-cyan-300 underline underline-offset-2 transition-colors"
               >
-                pablogamo666@gmail.com
+                contacto@oavsolutions.lat
               </a>
               .
             </p>
